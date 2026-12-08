@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title">
+  <title id="title">Баярлалаа — thanks for stopping by</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .halo { animation: halo 7s ease-in-out infinite; }
+    @keyframes halo { 0%, 100% { opacity: .7; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="150" rx="20"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#090D13"/>
+      <stop offset="1" stop-color="#151E2B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="600" cy="128" r="520" gradientTransform="translate(0 89.6) scale(1 .3)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D4A017" stop-opacity=".4"/>
+      <stop offset=".45" stop-color="#D4A017" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#D4A017" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sun" cx=".5" cy=".3" r=".7">
+      <stop offset="0" stop-color="#FFE7A0"/>
+      <stop offset=".5" stop-color="#F5C542"/>
+      <stop offset="1" stop-color="#C38C0C"/>
+    </radialGradient>
+    <pattern id="key" width="20" height="16" patternUnits="userSpaceOnUse">
+      <path d="M1 15V3h14v8H7V7h4M0 15h20" fill="none" stroke="#D4A017" stroke-opacity="0.42" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="150" fill="url(#sky)"/>
+    <rect width="1200" height="150" fill="url(#glow)" class="halo"/>
+    <circle cx="600" cy="128" r="40" fill="url(#sun)"/>
+    <polygon points="0,128 0,106.76 40,95.89 80,106.65 120,93.24 160,96.24 200,104.07 240,101.02 280,107.14 320,110.87 360,92.88 400,110.56 440,108.44 480,101.04 520,97.83 560,108.74 600,93.41 640,101.58 680,103.47 720,92.71 760,110.27 800,90.43 840,104.17 880,95.47 920,98.67 960,98.81 1000,101.56 1040,90.44 1080,102.15 1120,100.95 1160,107.16 1200,105.82 1200,128" fill="#1A2433"/>
+    <polygon points="0,128 0,118.65 30,120.67 60,108.25 90,121.99 120,116.65 150,117.08 180,118.88 210,109.6 240,120.79 270,120.62 300,109.68 330,109.39 360,116.32 390,115.68 420,121.14 450,112.07 480,120.79 510,115.72 540,121 570,113.24 600,111.58 630,113.5 660,115.95 690,109.5 720,121.03 750,118.62 780,116.71 810,114.78 840,111.62 870,112.35 900,113.16 930,116.14 960,121.43 990,110.32 1020,114.05 1050,108.98 1080,117.54 1110,114.02 1140,121.12 1170,109.63 1200,110.55 1200,128" fill="#121A25"/>
+    <rect y="128" width="1200" height="22" fill="#0B1017"/>
+    <line x1="0" y1="128.5" x2="1200" y2="128.5" stroke="#D4A017" stroke-opacity=".18"/>
+    <rect y="132" width="1200" height="16" fill="url(#key)"/>
+    <text x="600" y="48" text-anchor="middle" class="sans" font-size="26" font-weight="700" fill="#F5C542">Баярлалаа</text>
+    <text x="600" y="74" text-anchor="middle" class="mono" font-size="13" letter-spacing="3" fill="#9DA7B3">THANKS FOR STOPPING BY</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="149" rx="19.5" fill="none" stroke="#30363D"/>
+</svg>

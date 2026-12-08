@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 520 340" role="img" aria-labelledby="title desc">
+  <title id="title">Mailance</title>
+  <desc id="desc">Mailance: a personal-finance dashboard that reads bank-notification emails through the Gmail API with read-only access. Built with Flutter, Dart and Supabase.</desc>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .flow { animation: flow 1s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -20; } }
+    .ping { transform-origin: 218px 60px; animation: ping 2.4s ease-out infinite; }
+    @keyframes ping { 0% { opacity: .7; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(2.2); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="520" height="340" rx="16"/></clipPath>
+    <clipPath id="stage"><rect width="520" height="176"/></clipPath>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131A24"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="260" cy="100" r="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#44D1FD" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#44D1FD" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#E6EDF3" fill-opacity=".06"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="520" height="340" fill="#0D1117"/>
+    <rect width="520" height="176" fill="url(#top)"/>
+    <rect width="520" height="176" fill="url(#dots)"/>
+    <rect width="520" height="176" fill="url(#glow)"/>
+    <g clip-path="url(#stage)">
+      <g transform="translate(116 60)">
+        <rect x="1" y="1" width="102" height="68" rx="10" fill="#161B22" stroke="#D4A017" stroke-width="2"/>
+        <path d="M10 12l42 31 42-31" fill="none" stroke="#D4A017" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <circle cx="218" cy="60" r="10" fill="#F85149" class="ping"/>
+      <circle cx="218" cy="60" r="10" fill="#F85149"/>
+      <text x="218" y="64.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#fff">1</text>
+      <text x="168" y="152" text-anchor="middle" class="mono" font-size="10.5" letter-spacing=".5" fill="#9DA7B3">Gmail API · read-only</text>
+      <path d="M238 95h48" fill="none" stroke="#6E7681" stroke-width="2" stroke-dasharray="4 6" class="flow"/>
+      <path d="M284 89l7 6-7 6" fill="none" stroke="#6E7681" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="translate(306 20)">
+        <rect x="1" y="1" width="112" height="196" rx="18" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+        <rect x="41" y="10" width="32" height="6" rx="3" fill="#30363D"/>
+        <text x="15" y="38" class="mono" font-size="8.5" letter-spacing="1.2" fill="#6E7681">THIS MONTH</text>
+        <rect x="15" y="45" width="66" height="12" rx="4" fill="#E6EDF3" fill-opacity=".9"/>
+        <rect x="15" y="63" width="42" height="6" rx="3" fill="#3FB950" fill-opacity=".85"/>
+        <rect x="61" y="63" width="22" height="6" rx="3" fill="#F85149" fill-opacity=".7"/>
+        <rect x="16" y="126" width="9" height="24" rx="2.5" fill="#44D1FD" fill-opacity="0.75"/>
+        <rect x="30" y="112" width="9" height="38" rx="2.5" fill="#D4A017" fill-opacity="0.75"/>
+        <rect x="44" y="130" width="9" height="20" rx="2.5" fill="#44D1FD" fill-opacity="0.75"/>
+        <rect x="58" y="104" width="9" height="46" rx="2.5" fill="#D4A017" fill-opacity="0.75"/>
+        <rect x="72" y="120" width="9" height="30" rx="2.5" fill="#44D1FD" fill-opacity="0.75"/>
+        <rect x="86" y="94" width="9" height="56" rx="2.5" fill="#D4A017" fill-opacity="1"/>
+      </g>
+    </g>
+    <line x1="0" y1="176.5" x2="520" y2="176.5" stroke="#21262D"/>
+  </g>
+  <rect x=".5" y=".5" width="519" height="339" rx="15.5" fill="none" stroke="#30363D"/>
+  <text x="24" y="32" class="mono" font-size="12" letter-spacing="2" fill="#D4A017">01 · MOBILE · FINTECH</text>
+  <text x="24" y="216" class="sans" font-size="24" font-weight="700" fill="#E6EDF3">Mailance</text>
+  <path d="M476 214l10-10m-7 0h7v7" fill="none" stroke="#D4A017" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="sans" font-size="16" fill="#9DA7B3">
+    <tspan x="24" y="248">Personal-finance dashboard that reads bank-notification</tspan>
+    <tspan x="24" y="271">emails through the Gmail API with read-only access.</tspan>
+  </text>
+    <g transform="translate(24 292)">
+      <rect x=".5" y=".5" width="90" height="25" rx="12.5" fill="#161B22" stroke="#30363D"/>
+      <circle cx="15" cy="13" r="4" fill="#44D1FD"/>
+      <text x="26" y="17.5" class="mono" font-size="13" fill="#C9D1D9">Flutter</text>
+    </g>
+    <g transform="translate(122 292)">
+      <rect x=".5" y=".5" width="66" height="25" rx="12.5" fill="#161B22" stroke="#30363D"/>
+      <circle cx="15" cy="13" r="4" fill="#2CB7F6"/>
+      <text x="26" y="17.5" class="mono" font-size="13" fill="#C9D1D9">Dart</text>
+    </g>
+    <g transform="translate(196 292)">
+      <rect x=".5" y=".5" width="98" height="25" rx="12.5" fill="#161B22" stroke="#30363D"/>
+      <circle cx="15" cy="13" r="4" fill="#3ECF8E"/>
+      <text x="26" y="17.5" class="mono" font-size="13" fill="#C9D1D9">Supabase</text>
+    </g>
+</svg>

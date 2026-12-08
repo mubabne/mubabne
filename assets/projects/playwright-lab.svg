@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 520 340" role="img" aria-labelledby="title desc">
+  <title id="title">Playwright lab</title>
+  <desc id="desc">Playwright lab: end-to-end login, error-handling and cart tests across three browsers, with trace evidence. Built with Playwright and TypeScript.</desc>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .pass { animation: pass 4.5s ease-out infinite; }
+    @keyframes pass { 0%, 8% { opacity: 0; } 16%, 88% { opacity: 1; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="520" height="340" rx="16"/></clipPath>
+    <clipPath id="stage"><rect width="520" height="176"/></clipPath>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131A24"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="260" cy="100" r="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2EAD33" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#2EAD33" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#E6EDF3" fill-opacity=".06"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="520" height="340" fill="#0D1117"/>
+    <rect width="520" height="176" fill="url(#top)"/>
+    <rect width="520" height="176" fill="url(#dots)"/>
+    <rect width="520" height="176" fill="url(#glow)"/>
+    <g clip-path="url(#stage)">
+      <g transform="translate(184 40)">
+        <rect x=".5" y=".5" width="236" height="130" rx="10" fill="#10151C" stroke="#30363D"/>
+        <circle cx="15" cy="10" r="3.2" fill="#F85149"/><circle cx="26" cy="10" r="3.2" fill="#D29922"/><circle cx="37" cy="10" r="3.2" fill="#3FB950"/>
+        <text x="222" y="13.5" text-anchor="end" class="mono" font-size="9.5" fill="#6E7681">webkit</text>
+        <line x1="1" y1="20.5" x2="236" y2="20.5" stroke="#30363D"/>
+      </g>
+      <g transform="translate(162 56)">
+        <rect x=".5" y=".5" width="236" height="130" rx="10" fill="#12181F" stroke="#30363D"/>
+        <circle cx="15" cy="10" r="3.2" fill="#F85149"/><circle cx="26" cy="10" r="3.2" fill="#D29922"/><circle cx="37" cy="10" r="3.2" fill="#3FB950"/>
+        <text x="222" y="13.5" text-anchor="end" class="mono" font-size="9.5" fill="#6E7681">firefox</text>
+        <line x1="1" y1="20.5" x2="236" y2="20.5" stroke="#30363D"/>
+      </g>
+      <g transform="translate(140 72)">
+        <rect x=".5" y=".5" width="236" height="130" rx="10" fill="#161B22" stroke="#30363D"/>
+        <circle cx="15" cy="10" r="3.2" fill="#F85149"/><circle cx="26" cy="10" r="3.2" fill="#D29922"/><circle cx="37" cy="10" r="3.2" fill="#3FB950"/>
+        <text x="222" y="13.5" text-anchor="end" class="mono" font-size="9.5" fill="#6E7681">chromium</text>
+        <line x1="1" y1="20.5" x2="236" y2="20.5" stroke="#30363D"/>
+      </g>
+      <g class="pass" style="animation-delay:-4.5s">
+      <circle cx="162" cy="112" r="7.5" fill="#3FB950" fill-opacity=".16"/>
+      <path d="M158.5 112l2.5 2.6 4.6-5" fill="none" stroke="#3FB950" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="178" y="116" class="mono" font-size="12" fill="#C9D1D9">login</text>
+        <text x="360" y="116" text-anchor="end" class="mono" font-size="10" fill="#3FB950">passed</text>
+      </g>
+      <g class="pass" style="animation-delay:-4.15s">
+      <circle cx="162" cy="134" r="7.5" fill="#3FB950" fill-opacity=".16"/>
+      <path d="M158.5 134l2.5 2.6 4.6-5" fill="none" stroke="#3FB950" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="178" y="138" class="mono" font-size="12" fill="#C9D1D9">error handling</text>
+        <text x="360" y="138" text-anchor="end" class="mono" font-size="10" fill="#3FB950">passed</text>
+      </g>
+      <g class="pass" style="animation-delay:-3.8s">
+      <circle cx="162" cy="156" r="7.5" fill="#3FB950" fill-opacity=".16"/>
+      <path d="M158.5 156l2.5 2.6 4.6-5" fill="none" stroke="#3FB950" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="178" y="160" class="mono" font-size="12" fill="#C9D1D9">cart</text>
+        <text x="360" y="160" text-anchor="end" class="mono" font-size="10" fill="#3FB950">passed</text>
+      </g>
+    </g>
+    <line x1="0" y1="176.5" x2="520" y2="176.5" stroke="#21262D"/>
+  </g>
+  <rect x=".5" y=".5" width="519" height="339" rx="15.5" fill="none" stroke="#30363D"/>
+  <text x="24" y="32" class="mono" font-size="12" letter-spacing="2" fill="#D4A017">02 · END-TO-END TESTING</text>
+  <text x="24" y="216" class="sans" font-size="24" font-weight="700" fill="#E6EDF3">Playwright lab</text>
+  <path d="M476 214l10-10m-7 0h7v7" fill="none" stroke="#D4A017" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="sans" font-size="16" fill="#9DA7B3">
+    <tspan x="24" y="248">End-to-end login, error-handling, and cart tests across</tspan>
+    <tspan x="24" y="271">three browsers, with trace evidence.</tspan>
+  </text>
+    <g transform="translate(24 292)">
+      <rect x=".5" y=".5" width="114" height="25" rx="12.5" fill="#161B22" stroke="#30363D"/>
+      <circle cx="15" cy="13" r="4" fill="#2EAD33"/>
+      <text x="26" y="17.5" class="mono" font-size="13" fill="#C9D1D9">Playwright</text>
+    </g>
+    <g transform="translate(146 292)">
+      <rect x=".5" y=".5" width="114" height="25" rx="12.5" fill="#161B22" stroke="#30363D"/>
+      <circle cx="15" cy="13" r="4" fill="#3178C6"/>
+      <text x="26" y="17.5" class="mono" font-size="13" fill="#C9D1D9">TypeScript</text>
+    </g>
+</svg>
